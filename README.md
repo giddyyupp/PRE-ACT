@@ -34,6 +34,9 @@ alarms, leading to significant improvements on MM-AU subsets and Nexar. We
 further introduce a Separation Score to evaluate the global behavior of predicted
 risk curves beyond local temporal windows. 
 
+## News
+
+Our newer model [PRE-ACT+](https://github.com/giddyyupp/PRE-ACT-plus) is out! It solely uses continuous risk scores without any binary supervision at all. 
 
 ## Results
 
